@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>quize app</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+     <div class="top">
+            <div class="top-left">
+
+            </div>
+            <div class="top-right">
+              <div class="toggle-parent">
+                    <div class="toggle-child"></div>
+               </div>
+            </div>
+        </div>
+    <div class="parents1">
+       
+        <div class="bottom">
+            <div class="left">
+                <h1>Welcome to the </h1>
+                <h1>Frontend Quiz!</h1>
+                <p>Pick a subject to get startd.</p>
+            </div>
+            <div class="right">
+                <div class="right-child" id="right-child-1">
+                    <i class="fa-brands fa-html5 icon"></i>
+                    <h2>HTML</h2>
+                </div>
+                <div class="right-child" id="right-child-2">
+                    <i class="fa-brands fa-css3-alt icon"></i>
+                    <h2>CSS</h2>
+                </div>
+                <div class="right-child" id="right-child-3">
+                    <i class="fa-brands fa-js icon"></i>
+                    <h2>Javascript</h2>
+                </div>
+                <div class="right-child" id="right-child-4">
+                    <i class="fa-brands fa-sass icon"></i>
+                    <h2>scss</h2>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="parents2">
+        <div class="parents2-bottom">
+            <div class="parents2-bottom-left">
+               <div>
+                 <p>qution <i id="tenof">1</i> of 10 </p>
+                <h1 id="qution"> </h1>
+               </div>
+                <div class="prograss-parent">
+                    <div class="prograss-child"></div>
+                </div>
+            </div>
+            <div class="parents2-bottom-right">
+                <div class="section" id="section-a" onclick="answerchoice">
+                    <div>A</div>
+                    <h2 id="option-a"></h2>
+                </div>
+                <div class="section" id="section-b" onclick="answerchoice">
+                    <div>B</div>
+                    <h2 id="option-b"></h2>
+                </div>
+                <div class="section" id="section-c" onclick="answerchoice">
+                    <div>C</div>
+                    <h2 id="option-c"></h2>
+                </div>
+                <div class="section" id="section-d" onclick="answerchoice">
+                    <div>D</div>
+                    <h2 id="option-d"></h2>
+                </div>
+                <div class="button" id="qution-sumit-button">Submit Answer</div>
+            </div>
+        </div>
+        
+    </div>
+    <div class="result-box">
+            <h2>Correct Answer: <i id="correctAnwer""></i> / 10</h2>
+            <h1>Awesome bro 😎</h1>
+            <div class="btn-group">
+                <button class="home-btn">Back to Home</button>
+            </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
